@@ -1,0 +1,974 @@
+#navbar ul{
+    list-style-type:none;
+    padding:0px;
+    margin:0px;
+    overflow:hidden;
+}
+
+#navbar{
+    float:right;
+}
+
+#navbar a{
+    text-decoration: none;
+    padding:14px;
+    display:block;
+    text-align:center;
+    margin-top:40px;
+    padding-right:50px;
+    font-size:16px;
+    font-weight:bold;;
+    font-family:sans-serif;
+    color:black;
+}
+
+#navbar a:hover{
+    color:grey;
+    
+}
+
+#navbar li{
+    float:left;
+}
+
+.links{
+    float:right;
+}
+.madrid-logo-with-text img{
+    position:absolute;
+    margin-top:5px;
+    margin-left:20px;
+    width:auto;
+    height:100px;
+}
+
+
+.background-black{
+    background-color:black;
+}
+
+#container{
+    width:100%;
+    height:100%;
+    border:50px solid black;
+    background-color: black;
+    height:500px;
+    max-width:100%;
+}
+
+.Banner-text{
+    color:white;
+    font-weight:bold;
+    font-size:70px;
+    font-family:Arial, Helvetica, sans-serif;
+    padding-left:60px;
+    text-shadow:3px 3px lightgrey
+}
+
+.banner-images{
+    margin-top:-300px;
+    margin-left:100px
+}
+    
+
+.Ronaldo-Image {
+    display:flex;
+    display:block;
+    height:450px;
+    float:right;
+    margin-right:200px;
+    margin-top:-200px;
+    border-radius:10%;
+}
+
+.slogan{
+    color:white;
+    font-weight:bold;
+    font-size:50px;
+    padding-left:36px;
+}
+
+.hr-line-2{
+    margin-right:700px
+}
+
+.h1{
+    text-align:center;
+    font-weight:800;
+    font-size:40px;
+}
+
+.about{
+    display:flex;
+}
+.p1{
+    text-align: left;
+    width:100%;
+    margin-top:50px;
+    margin-bottom:50px;
+    font-weight:500;
+    font-family:sans-serif;
+}
+
+.about-team-image{
+    float:right;
+    display:flex;
+    height:230px;
+    border-radius:10px;
+    width:auto;
+    margin-top:60px;
+    margin-left:50px;
+    margin-right:200px;
+    display:block;
+    
+}
+
+.about-text{
+    margin-left:220px;
+    font-family: sans-serif;
+    font-size:17px;
+    margin-top:25px;
+}
+
+.p2{
+     text-align: left;
+    width:100%;
+    margin-top:50px;
+    margin-bottom:50px;
+    font-weight:500;
+    font-family:sans-serif;
+    margin-top:100px;
+    margin-left:70px;
+    max-width:800px
+}
+
+.stadium{
+    margin-left:200px;
+    font-family: sans-serif;
+    font-size:17px
+}
+
+.stadium-title{
+     text-align:center;
+    font-weight:800;
+    font-size:40px;
+     margin-top:100px;
+}
+
+.stadium-name{
+     text-align:center;
+    font-weight:500;
+    font-size:45px;
+}
+
+.stadium-img{
+    height:230px;
+    width:auto;
+    border-radius:10px;
+    margin-left:240px;
+    margin-right:200px;
+    
+}
+
+.Team-title{
+    text-align:center;
+    margin-top:100px;
+}
+
+.attackers{
+    margin-top:100px;
+    margin-bottom:100px;
+    text-decoration:underline;
+    text-align:center;
+    font-family:sans-serif;
+    font-weight:600;
+    font-size:24px
+}
+
+.Midfielder{
+        margin-top:100px;
+    margin-bottom:100px;
+    text-decoration:underline;
+    text-align:center;
+    font-family:sans-serif;
+    font-weight:600;
+    font-size:24px
+}
+
+.Defender{
+          margin-top:100px;
+    margin-bottom:100px;
+    text-decoration:underline;
+    text-align:center;
+    font-family:sans-serif;
+    font-weight:600;
+    font-size:24px
+}
+
+.Goalkeeper{
+          margin-top:100px;
+    margin-bottom:100px;
+    text-decoration:underline;
+    text-align:center;
+    font-family:sans-serif;
+    font-weight:600;
+    font-size:24px
+}
+
+.manager{
+    margin-top:100px;
+    margin-bottom:100px;
+    text-decoration:underline;
+    text-align:center;
+    font-family:sans-serif;
+    font-weight:600;
+    font-size:24px
+}
+
+
+.boxes{
+    display:inline-flex;
+    margin-left:20px
+}
+
+.rectangel-box-1{
+   width:200px;
+   height:300px;
+   background-image: linear-gradient(to bottom right,RGB(135, 206, 235),RGB(100, 149, 237),RGB(100, 149, 237));
+   border:2px solid black;
+   margin-left:190px;
+   border-radius:10px
+} 
+
+.mbappe-img{
+    height:226px;
+    width:auto;
+    margin-left:-202px;
+    margin-top:2px;
+    border-radius:10px;
+}
+
+.rodrygo-img{
+    height:230px;
+    width:200px;
+    margin-left:-202px;
+    border-radius:10px;
+}
+
+.vini-img{
+    margin-left:-202px;
+    margin-top:2px;
+    width:200px;
+    height:235px;
+    border-radius:10px
+}
+
+.mbappe{
+    margin-top:245px;
+    margin-left:-130px;
+    font-family:sans-serif;
+    font-size:18px;
+    color:darkblue;
+    text-decoration:none;
+}
+
+.vini{
+     margin-top:245px;
+    margin-left:-130px;
+    font-family:sans-serif;
+    font-size:18px;
+    color:darkblue;
+    text-decoration:none;
+}
+
+.rodrygo{
+    margin-top:245px;
+    margin-left:-130px;
+    font-family:sans-serif;
+    font-size:18px;
+    color:darkblue;
+    text-decoration:none;
+}
+
+.boxes a:hover{
+   display:block;
+   filter:drop-shadow(0 0 10px black);
+}
+
+
+
+
+
+.rectangel-box-1{
+   width:200px;
+   height:300px;
+   background-image: linear-gradient(to bottom right,RGB(135, 206, 235),RGB(100, 149, 237),RGB(100, 149, 237));
+   border:2px solid black;
+   margin-left:190px;
+   border-radius:10px
+} 
+
+.valverde-img{
+    height:226px;
+    width:200px;
+    margin-left:-202px;
+    margin-right:65px;
+    margin-top:2px;
+    border-radius:10px;
+}
+
+.bellingham-img{
+    height:230px;
+    width:200px;
+    margin-left:-202px;
+    margin-right:43px;
+    border-radius:10px;
+}
+
+.tchouameni-img{
+    margin-left:-202px;
+    margin-top:2px;
+    width:200px;
+    height:235px;
+    border-radius:10px
+}
+
+.valverde{
+    margin-top:245px;
+    margin-left:-200px;
+    font-family:sans-serif;
+    font-size:18px;
+    color:darkblue;
+    text-decoration:none;
+}
+
+.bellingham{
+     margin-top:245px;
+    margin-left:-200px;
+    font-family:sans-serif;
+    font-size:18px;
+    color:darkblue;
+    text-decoration:none;
+}
+
+.tchouameni{
+    margin-top:245px;
+    margin-left:-150px;
+    font-family:sans-serif;
+    font-size:18px;
+    color:darkblue;
+    text-decoration:none;
+}
+
+.boxes a:hover{
+   display:block;
+   filter:drop-shadow(0 0 10px black);
+}
+
+
+
+
+
+.rectangel-box-1{
+   width:200px;
+   height:300px;
+   background-image: linear-gradient(to bottom right,RGB(135, 206, 235),RGB(100, 149, 237),RGB(100, 149, 237));
+   border:2px solid black;
+   margin-left:190px;
+   border-radius:10px
+} 
+
+.huijsen-img{
+    height:226px;
+    width:200px;
+    margin-left:-202px;
+    margin-top:2px;
+    border-radius:10px;
+}
+
+.trent-img{
+    height:230px;
+    width:200px;
+    margin-left:-202px;
+    border-radius:10px;
+}
+
+.rüdiger-img{
+    margin-left:-202px;
+    margin-top:2px;
+        margin-right:0px;
+    width:200px;
+    height:235px;
+    border-radius:10px
+}
+
+.dani-img{
+    height:226px;
+    width:200px;
+    margin-left:-202px;
+    margin-top:2px;
+    border-radius:10px;
+}
+
+.huijsen{
+    margin-top:245px;
+    margin-left:-130px;
+    margin-bottom:70px;
+    font-family:sans-serif;
+    font-size:18px;
+    color:darkblue;
+    text-decoration:none;
+}
+
+.trent{
+     margin-top:245px;
+    margin-left:-130px;
+    font-family:sans-serif;
+    font-size:18px;
+    color:darkblue;
+    text-decoration:none;
+}
+
+.rüdiger{
+    margin-top:245px;
+    margin-left:-130px;
+    font-family:sans-serif;
+    font-size:18px;
+    color:darkblue;
+    text-decoration:none;
+}
+
+.dani{
+    margin-top:245px;
+    margin-left:-130px;
+    font-family:sans-serif;
+    font-size:18px;
+    color:darkblue;
+    text-decoration:none;
+}
+
+.boxes a:hover{
+   display:block;
+   filter:drop-shadow(0 0 10px black);
+}
+
+
+
+
+.rectangel-box-1{
+   width:200px;
+   height:300px;
+   background-image: linear-gradient(to bottom right,RGB(135, 206, 235),RGB(100, 149, 237),RGB(100, 149, 237));
+   border:2px solid black;
+   margin-left:190px;
+   border-radius:10px
+} 
+
+
+
+.courtois-img{
+    height:230px;
+    width:200px;
+    margin-left:-202px;
+    border-radius:10px;
+}
+
+.xabi-img{
+    margin-left:-202px;
+    margin-top:2px;
+    width:200px;
+    height:235px;
+    border-radius:10px;
+}
+
+
+
+.courtois{
+     margin-top:245px;
+    margin-left:-130px;
+    font-family:sans-serif;
+    font-size:18px;
+    color:darkblue;
+    text-decoration:none;
+}
+
+.xabi{
+    margin-top:245px;
+    margin-left:-130px;
+    font-family:sans-serif;
+    font-size:18px;
+    color:darkblue;
+    text-decoration:none;
+}
+
+.boxes a:hover{
+   display:block;
+   filter:drop-shadow(0 0 10px black);
+}
+
+.Trophies-title{
+    text-align:center;
+    margin-top:100px;
+}
+
+
+
+.CL-dropdown {
+  position: relative;
+  display: inline-block;
+  margin-top:100px;
+  margin-left:320px;
+}
+
+.CL-dropdown-content {
+  display: none;
+  position: absolute;
+  background-color: #f9f9f9;
+  min-width: 160px;
+  box-shadow: 0px 8px 16px 0px rgba(0,0,0,0.2);
+  padding: 12px 16px;
+  z-index: 1;
+  border-radius:10px;
+}
+
+.CL-dropdown:hover .CL-dropdown-content {
+  display: block;
+  cursor:pointer;
+}
+
+
+
+
+.FIFA-dropdown {
+  position: relative;
+  display: inline-block;
+  margin-left:100px;
+  margin-top:100px;
+}
+
+.FIFA-dropdown-content {
+  display: none;
+  position: absolute;
+  background-color: #f9f9f9;
+  min-width: 160px;
+  box-shadow: 0px 8px 16px 0px rgba(0,0,0,0.2);
+  padding: 12px 16px;
+  z-index: 1;
+  border-radius:10px;
+}
+
+.FIFA-dropdown:hover .FIFA-dropdown-content {
+  display: block;
+  cursor:pointer;
+}
+
+
+
+.super-cup-dropdown {
+  position: relative;
+  display: inline-block;
+  margin-left:100px;
+  margin-top:100px;
+  margin-bottom:-300px
+}
+
+.super-cup-dropdown-content {
+  display: none;
+  position: absolute;
+  background-color: #f9f9f9;
+  min-width: 160px;
+  box-shadow: 0px 8px 16px 0px rgba(0,0,0,0.2);
+  padding: 12px 16px;
+  z-index: 1;
+  border-radius:10px;
+}
+
+.super-cup-dropdown:hover .super-cup-dropdown-content {
+  display: block;
+  cursor:pointer;
+}
+
+
+
+.uefa-cup-dropdown {
+  position: relative;
+  display: inline-block;
+  margin-top:100px;
+  margin-left:320px
+}
+
+.uefa-cup-dropdown-content {
+  display: none;
+  position: absolute;
+  background-color: #f9f9f9;
+  min-width: 160px;
+  box-shadow: 0px 8px 16px 0px rgba(0,0,0,0.2);
+  padding: 12px 16px;
+  z-index: 1;
+  border-radius:10px;
+}
+
+.uefa-cup-dropdown:hover .uefa-cup-dropdown-content {
+  display: block;
+  cursor:pointer;
+}
+
+
+
+.la-liga-dropdown {
+  position: relative;
+  display: inline-block;
+  margin-left:150px;
+  margin-top:200px;
+}
+
+.la-liga-dropdown-content {
+  display: none;
+  position: absolute;
+  background-color: #f9f9f9;
+  min-width: 160px;
+  box-shadow: 0px 8px 16px 0px rgba(0,0,0,0.2);
+  padding: 12px 16px;
+  z-index: 1;
+  border-radius:10px;
+}
+
+.la-liga-dropdown:hover .la-liga-dropdown-content {
+  display: block;
+  cursor:pointer;
+}
+
+
+
+.spanish-cup-dropdown {
+  position: relative;
+  display:block;
+  margin-top:-20px;
+  margin-left:800px;
+}
+
+.spanish-cup-dropdown-content {
+  display: none;
+  position: absolute;
+  background-color: #f9f9f9;
+  min-width: 160px;
+  box-shadow: 0px 8px 16px 0px rgba(0,0,0,0.2);
+  padding: 12px 16px;
+  z-index: 1;
+  border-radius:10px;
+}
+
+.spanish-cup-dropdown:hover .spanish-cup-dropdown-content {
+  display: block;
+  cursor:pointer;
+}
+
+.history{
+    text-align:center;
+    margin-bottom:100px;
+}
+
+
+.vertical-line{
+    border:2px solid black;
+    border-radius:10px;
+    width:3px;
+    color:lightgrey;
+    height:800px;
+    margin-left:200px
+}
+
+.dot1{
+    width:25px;
+    height:25px;
+    background-color:black;
+    border-radius:50%;
+    margin-left:191px;
+    margin-top:-805px
+}
+
+
+.the-start{
+    margin-top:-120px
+}
+
+.first-year{
+    font-size:2em;
+    font-family: sans-serif;
+}
+
+.dropdown-1905 {
+  position: relative;
+  display: inline-block;
+  margin-top:100px;
+  margin-left:320px;
+}
+
+.dropdown-1905-content {
+  display: none;
+  position: absolute;
+  background-color: #f9f9f9;
+  min-width: 500px;
+  box-shadow: 0px 8px 16px 0px rgba(0,0,0,0.2);
+  padding: 12px 16px;
+  z-index: 1;
+  border-radius:10px;
+}
+
+.dropdown-1905:hover .dropdown-1905-content {
+  display: block;
+  cursor:pointer;
+}
+
+.undertitle{
+    font-size:20px
+}
+
+.hr1{
+    margin-top:-750px;
+    border-top:dashed 3px;
+    max-width:118px;
+    margin-left:200px;
+    
+}
+
+.hr2{
+    margin-top:215px;
+    border-top:dashed 3px;
+    max-width:118px;
+    margin-left:200px;
+    
+}
+
+.hr3{
+    margin-top:210px;
+    border-top:dashed 3px;
+    max-width:118px;
+    margin-left:200px;
+    
+}
+
+.hr4{
+    margin-top:213px;
+    border-top:dashed 3px;
+    max-width:118px;
+    margin-left:200px;
+    
+}
+
+.shop{
+    margin-top:300px;
+    text-align:center;
+}
+
+.home-jersy{
+    margin-left:-202px;
+    margin-top:2px;
+    width:200px;
+    height:240px;
+    border-radius:10px;
+}
+
+.away-jersy{
+    margin-left:-202px;
+    margin-top:2px;
+    width:200px;
+    height:240px;
+    border-radius:10px;
+}
+
+.alternet-jersy{
+    margin-left:-202px;
+    margin-top:2px;
+    width:200px;
+    height:240px;
+    border-radius:10px;
+}
+
+.shop-boxes{
+    margin-top:100px;
+    margin-bottom:50px;
+}
+
+
+.Buy-now1{
+    margin-top:256px;
+    margin-left:-148px;
+    font-size:25px;
+    font-family:sans-serif;
+    font-weight:600;
+    text-decoration:none;
+    color:rgb( 225, 217, 209);
+    border-radius:15px;
+    margin-bottom:10px
+}
+
+.Buy-now2{
+    margin-top:256px;
+    margin-left:-148px;
+    font-size:25px;
+    font-family:sans-serif;
+    font-weight:600;
+    text-decoration:none;
+    color:rgb( 225, 217, 209);
+    border-radius:15px;
+    margin-bottom:10px
+}
+
+.Buy-now3{
+    margin-top:256px;
+    margin-left:-148px;
+    font-size:25px;
+    font-family:sans-serif;
+    font-weight:600;
+    text-decoration:none;
+    color:rgb( 225, 217, 209);
+    border-radius:15px;
+    margin-bottom:10px
+}
+
+.footer{
+    background-color: lightgrey;
+    text-align: center;
+    font-size:25px;
+    height:100px;
+    margin-left:-100px
+}
+
+.footer-name{
+    padding-top:40px;
+}
+
+
+
+@media all and (max-width:470px){
+    #navbar{
+        margin-left:70px;
+        margin-top:100px;
+    }
+
+    #container{
+        object-fit:cover;
+        width:100%;
+        max-width:100%;
+        margin-left:-50px;
+        margin-top:350px
+    }
+
+    .Banner-text{
+        font-size:40px;
+        margin-top:-150px;
+        margin-left:-50px
+    }
+
+    .slogan{
+        font-size:40px
+    }
+
+    .Ronaldo-Image{
+        height:300px;
+        margin-top:50px;
+        margin-right:70px
+    }
+
+    .h1{
+        margin-top:200px
+    }
+
+    .p1{
+        margin-left:200px;
+        font-size:15px;
+        margin-top:0px
+    }
+
+    .about-team-image{
+        margin-left:-90px;
+        margin-top:250px;
+        width:300px;
+        height:auto;
+        font-family:sans-serif;
+    }
+
+    .about-text{
+        margin-left:-160px
+    }
+
+    
+    .p2{
+        margin-left:200px;
+        font-size:15px;
+        margin-top:100px;
+        max-width:300px
+    }
+
+    .stadium-img{
+        margin-left:190px;
+        margin-top:00px;
+        width:auto;
+        height:170px;
+        font-family:sans-serif;
+    }
+
+    .stadium{
+        margin-left:-160px;
+        
+    }
+
+    .boxes{
+        margin-left:-110px;
+        margin-bottom:50px
+    }
+
+    .CL-dropdown{
+        margin-left:100px;
+    }
+
+
+    .uefa-cup-dropdown{
+        margin-left:100px;
+        margin-bottom: 0px;
+    }
+
+    .la-liga-dropdown{
+        margin-top:100px;
+    }
+
+    .vertical-line{
+        margin-left:10px
+    }
+
+    .dot1{
+        margin-left:2px
+    }
+
+    .hr1{
+        margin-left:10px
+    }
+    .hr2{
+        margin-left:10px
+    }
+    .hr3{
+        margin-left:10px
+    }
+    .hr4{
+        margin-left:10px
+    }
+
+    .first-year{
+        margin-left:-190px
+    }
+
+    .dropdown-1905-content{
+        margin-left:-320px;
+        max-width:300px
+    }
+
+    .description{
+        margin-left:10px;
+        max-width:300px
+    }
+
+    .footer-name{
+        margin-right:-100px
+    }
+}
